@@ -28,7 +28,9 @@ GEMINI_API_KEY = ""
 # ==========================
 
 # DATA_FOLDER = "data"
-DEFAULT_DATASET = "data/Titanic.csv"
+from pathlib import Path
+
+DEFAULT_DATASET = Path("data") / "titanic.csv"
 
 OUTPUT_FOLDER = "output"
 
